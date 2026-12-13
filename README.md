@@ -1,1 +1,1 @@
-look out the window)
+Look out the window)
